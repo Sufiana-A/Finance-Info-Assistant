@@ -1,0 +1,7 @@
+# Log files
+*.log
+finance_scraper.log
+
+# Data files  
+*.json
+finance_data_*.json
